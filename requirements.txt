@@ -1,0 +1,8 @@
+opencv-python
+numpy
+mss
+pyautogui
+treys
+tensorflow
+scikit-learn
+
